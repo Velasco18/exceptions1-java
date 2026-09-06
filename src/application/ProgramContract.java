@@ -8,6 +8,7 @@ import java.util.Scanner;
 import model.entities.Contract;
 import model.entities.Installment;
 import model.services.ContractService;
+import model.services.Paypalservice;
 
 public class ProgramContract {
 
@@ -32,7 +33,7 @@ public class ProgramContract {
 		int n = sc.nextInt();
 		
 		
-		ContractService contractService = new ContractService(null);
+		ContractService contractService = new ContractService(new Paypalservice());
 		
 		contractService.processContract(obj, n);
 		
